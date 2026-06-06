@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Open Sans Local';
+  src: local('Open Sans');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Poppins Local';
+  src: local('Poppins');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Merriweather Local';
+  src: local('Merriweather');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Yanone Kaffeesatz Local';
+  src: local('Yanone Kaffeesatz');
+  font-display: swap;
+}
+body { font-family: 'Open Sans Local', Arial, sans-serif; }

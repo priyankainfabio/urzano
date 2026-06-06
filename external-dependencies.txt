@@ -1,0 +1,22 @@
+Unavoidable external dependencies: none for runtime assets.
+
+External links/blocked third-party services replaced or disabled:
+- schema.org/InStock
+- community.wellpro.one/feed
+- content.app-sources.com/ (download failed: HTTP Error 403: Forbidden)
+- content.app-sources.com/s/53775414827065853/uploads/Banner/android-chrome-512x512-6411461.png
+- play.fabulousmedia.in/sitecredit/sitecredit.js
+- static.web-repository.com (download failed: HTTP Error 403: Forbidden)
+- static.web-repository.com/scripts/platform.client.min.js?v=1184
+- static.web-repository.com/styles/images/animated-overlay.gif (download failed: HTTP Error 403: Forbidden)
+- static.web-repository.com/styles/images/ui-bg_flat_0_aaaaaa_40x100.png (download failed: HTTP Error 403: Forbidden)
+- static.web-repository.com/styles/images/ui-bg_glass_55_fbf9ee_1x400.png (download failed: HTTP Error 403: Forbidden)
+- static.web-repository.com/styles/images/ui-bg_glass_95_fef1ec_1x400.png (download failed: HTTP Error 403: Forbidden)
+- twitter.com/Wellproofficial
+- urzano.com/services (route failed: HTTP Error 404: Not Found)
+- urzano.com/store/urzano-osteo-ciss (route failed: HTTP Error 404: Not Found)
+- wellpro.one/
+- wellpro.one/about-us
+- wellpro.one/blog
+- wellpro.one/contact-us
+- www.linkedin.com/company/wellpro-wellness/
